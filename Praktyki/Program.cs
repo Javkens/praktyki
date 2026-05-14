@@ -14,7 +14,7 @@ public class Program
         
         foreach (var person in people)
         {
-            string formattedName = GetNameWithPrefix(name);
+            string formattedName = GetNameWithPrefix( person.Name);
     
             Console.WriteLine(formattedName);
         }
