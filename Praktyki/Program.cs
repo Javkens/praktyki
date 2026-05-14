@@ -6,7 +6,7 @@ public class Program
     {
         Console.WriteLine("Hello World!\nTest");
         
-        int a = 1;
+        //int a = 1;
         Person person1 = new Person("Artur", "Nowak");
         Person person2 = new Person("Kasia", "Kowalczyk");
         Person person3 = new Person("Marek", "Kowalski");
@@ -14,35 +14,9 @@ public class Program
         
         foreach (var person in people)
         {
-            string formattedName = GetNameWithPrefix(name);
+            string formattedName = person.GetNameWithPrefix();
     
             Console.WriteLine(formattedName);
         }
-    }
-    
-    public static string ResolveGender(string name)
-    {
-        if (name.EndsWith("a"))
-        {
-            return "Pani";
-        } else
-        {
-            return "Pan";
-        }
-    }
-
-    public static string GetNameWithPrefix(string prefix, string name)
-    {
-        return $"{prefix} {name}";
-    }
-
-    public static string GetNameWithPrefix(string name)
-    {
-        return $"{ResolveGender(name)} {name}";
-    }
-
-    public static void ShowNameWithPrefix(string prefix, string name)
-    {
-        Console.WriteLine($"{prefix} {name}");
     }
 }
