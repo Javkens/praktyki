@@ -12,9 +12,10 @@ public class Program
         Person person3 = new Person("Marek", "Kowalski");
         List<Person> people = new List<Person> { person1, person2, person3 };
         
+        
         foreach (var person in people)
         {
-            string formattedName = GetNameWithPrefix(name);
+            string formattedName = GetNameWithPrefix(person.Name);
     
             Console.WriteLine(formattedName);
         }
